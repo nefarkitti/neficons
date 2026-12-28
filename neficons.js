@@ -1,9 +1,5 @@
 //nef
 let path = "https://icons.nefarkitti.dev/assets/"
-if (["localhost", "127.0.0.1"].includes(window.location.hostname)) {
-    path = "/assets/"
-    console.warn("nfi - running test dir")
-}
 
 // https://bobbyhadz.com/blog/detect-when-element-is-added-or-removed-from-dom-using-javascript
 const startObserving = (domNode) => {
