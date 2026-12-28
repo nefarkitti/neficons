@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,16 +11,72 @@
     <script src="/neficons.js"></script>
 
 </head>
+
 <body>
-    
+
     <h1>hey</h1>
 
-    <p>
+    <div style="display: flex;flex-wrap: wrap;gap: 2px;">
+        <i class="nfi lang-js"></i><i class="nfi red-pin"></i><i class="nfi lang-rust"></i><i
+            class="nfi lang-css"></i><i class="nfi lang-html"></i><i class="nfi info"></i><i
+            class="nfi warning-yellow"></i><i class="nfi warning-red"></i><i class="nfi person"></i><i
+            class="nfi people"></i>
+        <i class="nfi check"></i><i class="nfi cross"></i>
+        <i class="nfi letter"></i>
+        <i class="nfi letter-ping"></i>
+        <i class="nfi letter-open"></i>
+        <i class="nfi emoji-smile"></i>
+        <i class="nfi emoji-neutral"></i>
+        <i class="nfi emoji-frown"></i>
+        <i class="nfi flag-gb"></i>
+        <i class="nfi flag-br"></i>
+        <i class="nfi flag-us"></i>
+        <i class="nfi flag-cn"></i>
+        <i class="nfi flag-jp"></i>
+        <i class="nfi flag-fi"></i>
+        <i class="nfi flag-gb-sct"></i>
+        <i class="nfi flag-id"></i>
+        <i class="nfi flag-pl"></i>
+        <i class="nfi flag-qa"></i>
+        <i class="nfi flag-pt"></i>
+        <i class="nfi flag-es"></i>
+        <i class="nfi flag-my"></i>
+        <i class="nfi flag-kr"></i>
+        <i class="nfi flag-ca"></i>
+        <i class="nfi brand-youtube"></i>
+        <i class="nfi brand-discord"></i>
+        <i class="nfi brand-github"></i>
+        <i class="nfi brand-twitter"></i>
+        <i class="nfi flag-trans"></i>
+        <i class="nfi flag-gay"></i>
+        <i class="nfi flag-lesbian"></i>
+        <i class="nfi flag-bisexual"></i>
+    </div>
 
-        this is a paragraph
-        <i class="nfi lang-js"></i><i class="nfi red-pin"></i><i class="nfi lang-rust"></i><i class="nfi lang-css"></i><i class="nfi lang-html"></i>
+    <div>
+        <button id="btn">add</button>
+    </div>
 
-    </p>
+    <div id="tester"></div>
+
+    <script>
+
+        let variable = true
+
+        document.getElementById("btn").onclick = function () {
+
+            variable = !variable
+
+            if (variable) {
+                document.getElementById("tester").innerHTML = `<i class="nfi person"></i>`
+            } else {
+                document.getElementById("tester").innerHTML = `<i class="nfi people"></i>`
+            }
+
+        }
+
+    </script>
 
 </body>
+
 </html>
