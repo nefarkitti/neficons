@@ -22,7 +22,7 @@ window.addEventListener("load", (e) => {
 
             if (classItem == "nfi") return;
 
-            let setupPath = `/library/${classItem}.png`
+            let setupPath = `/assets/${classItem}.png`
 
             element.style.width = `${getComputedFontSize}px`
             element.style.height = `${getComputedFontSize}px`
