@@ -1,5 +1,5 @@
 //nef
-let path = "https://icons.nefarkitti.dev/assets/"
+let nfi_path = "https://icons.nefarkitti.dev/assets/"
 
 // https://bobbyhadz.com/blog/detect-when-element-is-added-or-removed-from-dom-using-javascript
 const startObserving = (domNode) => {
@@ -45,7 +45,7 @@ function nfiSetupI(element) {
 
     getClassList.forEach(classItem => {
 
-        let setupPath = `${path}${classItem}.png`
+        let setupPath = `${nfi_path}${classItem}.png`
 
         if (classItem == "nfi") return;
 
