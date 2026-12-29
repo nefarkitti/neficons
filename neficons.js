@@ -30,6 +30,7 @@ const startObserving = (domNode) => {
 };
 
 const nfiStyle = document.createElement("style")
+nfiStyle.id = "nfi-main"
 nfiStyle.innerHTML = `
 i.nfi {
     display: inline-block;
